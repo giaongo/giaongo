@@ -15,9 +15,11 @@
 </div>
 
 ### About Me :
-I'm a junior software developer at <a href="https://diploi.com/" target="_blank">Diploi.com</a>. Whether it's crafting dynamic web apps, mobile apps, contributing to different enterprise projects, or experimenting with new technologies, I enjoy solving real-world problems through code.
-- 📫 Reach me through email: phuonggiao.ngo@gmail.com
-- 🌐 Visit my portfolio website: <a href="https://www.giao-ngo.com/" href="__target">Giao Ngo | Portfolio</a>
+I'm a software developer who enjoys building practical, reliable software and exploring new technologies. Whether I'm developing web applications, working on backend and cloud systems, contributing to larger projects, or experimenting with AI and developer tools, I enjoy turning ideas into solutions through code.
+
+* 📫 Reach me at **[phuonggiao.ngo@gmail.com](mailto:phuonggiao.ngo@gmail.com)**
+* 🌐 Visit my portfolio: <a href="https://www.giao-ngo.com/" target="_blank">Giao Ngo | Portfolio</a>
+
 
 ### Languages and Tools :
 <div>
